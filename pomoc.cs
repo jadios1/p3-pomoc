@@ -31,4 +31,5 @@ Attribute:
 public class OptionAttribute : System.Attribute
 
 
-
+var tryParse = prop.PropertyType.GetMethod("TryParse",
+    new[] { typeof(string), typeof(IFormatProvider), prop.PropertyType.MakeByRefType() });
